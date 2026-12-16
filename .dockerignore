@@ -1,0 +1,10 @@
+.venv
+.git
+**/__pycache__
+frontend/node_modules
+frontend/dist
+*.log
+work
+.coverage*
+.pytest_cache
+.ruff_cache
